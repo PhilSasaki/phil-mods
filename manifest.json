@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:37:21",
+  "updated": "2026-12-22T16:39:40",
   "source": "https://www.gta6mod.cc",
   "count": 1,
   "mods": [
@@ -12,6 +12,10 @@
       "size": 14634648,
       "sha256": "4ec6359aa7961d32b3d1457d529710ac8bd12d683f9a25114810a501b45f13a2",
       "url": "https://github.com/PhilSasaki/phil-mods/releases/download/mods/P001.zip",
+      "mirrors": [
+        "https://gh-proxy.com/https://github.com/PhilSasaki/phil-mods/releases/download/mods/P001.zip",
+        "https://ghproxy.net/https://github.com/PhilSasaki/phil-mods/releases/download/mods/P001.zip"
+      ],
       "install": {
         "type": "vise-plugins",
         "hint": "VISE 插件，解到插件目录",
