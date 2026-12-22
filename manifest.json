@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:42:18",
+  "updated": "2026-12-22T16:42:24",
   "source": "https://www.gta6mod.cc",
   "count": 2,
   "mods": [
@@ -36,8 +36,8 @@
         "https://ghproxy.net/https://github.com/PhilSasaki/phil-mods/releases/download/mods/T001.zip"
       ],
       "install": {
-        "type": "manual",
-        "hint": "结构无法自动判定，需要人工指定 install 规则",
+        "type": "vise-plugins",
+        "hint": "人工指定",
         "target": "lmb"
       },
       "source": "https://www.gta6mod.cc"
