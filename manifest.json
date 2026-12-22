@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:39:40",
+  "updated": "2026-12-22T16:42:18",
   "source": "https://www.gta6mod.cc",
-  "count": 1,
+  "count": 2,
   "mods": [
     {
       "id": "P001",
@@ -19,6 +19,25 @@
       "install": {
         "type": "vise-plugins",
         "hint": "VISE 插件，解到插件目录",
+        "target": "lmb"
+      },
+      "source": "https://www.gta6mod.cc"
+    },
+    {
+      "id": "T001",
+      "title": "安装链路自检包",
+      "category": "测试",
+      "version": "1.0",
+      "size": 207,
+      "sha256": "a148cc6bc000bc11c629b7ef50a9e762fa1fc5c2541fe62ed85c75f5aeeebb09",
+      "url": "https://github.com/PhilSasaki/phil-mods/releases/download/mods/T001.zip",
+      "mirrors": [
+        "https://gh-proxy.com/https://github.com/PhilSasaki/phil-mods/releases/download/mods/T001.zip",
+        "https://ghproxy.net/https://github.com/PhilSasaki/phil-mods/releases/download/mods/T001.zip"
+      ],
+      "install": {
+        "type": "manual",
+        "hint": "结构无法自动判定，需要人工指定 install 规则",
         "target": "lmb"
       },
       "source": "https://www.gta6mod.cc"
